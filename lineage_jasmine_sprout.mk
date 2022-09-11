@@ -23,8 +23,6 @@ PRODUCT_NAME := lineage_jasmine_sprout
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 
-TARGET_VENDOR_PRODUCT_NAME := jasmine
-
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="jasmine-user 8.1.0 OPM1.171019.011 V9.6.17.0.ODIMIFE release-keys" \
     BuildFingerprint=xiaomi/jasmine/jasmine_sprout:8.1.0/OPM1.171019.011/V9.6.17.0.ODIMIFE:user/release-keys
