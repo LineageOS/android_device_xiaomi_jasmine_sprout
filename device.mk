@@ -37,10 +37,6 @@ PRODUCT_PACKAGES_DEBUG += \
 
 $(call soong_config_set,QTI_GPT_UTILS,USE_BSG_FRAMEWORK,false)
 
-# Fingerprint
-PRODUCT_PACKAGES += \
-    com.fingerprints.extension@1.0.vendor
-
 # Init
 PRODUCT_PACKAGES += \
     fstab.qcom \
@@ -55,10 +51,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES_DEBUG += \
     update_engine_client
-
-# VNDK
-PRODUCT_PACKAGES += \
-    libhidlbase-v32.vendor
 
 # Wifi
 PRODUCT_PACKAGES += \
