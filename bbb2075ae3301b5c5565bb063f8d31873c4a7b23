@@ -16,6 +16,24 @@
       "message": "fwiw, you can build this from source as well https://github.com/LineageOS/android_hardware_xiaomi/tree/lineage-23.2/interfaces/goodix/hardware/fingerprint/1.0",
       "revId": "bbb2075ae3301b5c5565bb063f8d31873c4a7b23",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "216e0050_74a5be13",
+        "filename": "extract-files.sh",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-06-09T12:50:49Z",
+      "side": 1,
+      "message": "I didn\u0027t check if it was the same given the different name",
+      "parentUuid": "5d9a33a5_cd124fa9",
+      "revId": "bbb2075ae3301b5c5565bb063f8d31873c4a7b23",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
